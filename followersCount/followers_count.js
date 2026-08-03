@@ -13,6 +13,11 @@ function checkCountValue() {
     }
 }
 
+function resetCount(){
+    count = 0;
+    document.getElementById('countDisplay').innerHTML = 0;
+}
+
 function displayCount() {
     document.getElementById('countDisplay').innerHTML = count;
 }
